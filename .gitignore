@@ -361,3 +361,7 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+/cadastro-de-visitantes/Migrations
+/cadastro-de-visitantes/visitantes.db
+/cadastro-de-visitantes/visitantes.db-shm
+/cadastro-de-visitantes/visitantes.db-wal

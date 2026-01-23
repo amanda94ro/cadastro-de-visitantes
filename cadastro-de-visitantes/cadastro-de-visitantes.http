@@ -1,6 +1,31 @@
-@cadastro_de_visitantes_HostAddress = http://localhost:5038
+@baseUrl = http://localhost:5038
 
-GET {{cadastro_de_visitantes_HostAddress}}/weatherforecast/
-Accept: application/json
+### Criar visitante
+POST {{baseUrl}}/visitantes
+Content-Type: application/json
 
-###
+{
+  "nome": "João Silva",
+  "documento": "123456789",
+  "motivo": "Reunião"
+}
+
+### Listar visitantes
+GET {{baseUrl}}/visitantes
+
+### Buscar visitante por id
+GET {{baseUrl}}/visitantes/1
+
+### Atualizar visitante
+PUT {{baseUrl}}/visitantes/1
+Content-Type: application/json
+
+{
+  "nome": "João Silva Atualizado",
+  "documento": "987654321",
+  "motivo": "Entrevista"
+}
+
+### Deletar visitante
+DELETE {{baseUrl}}/visitantes/1
+
